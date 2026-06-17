@@ -1,0 +1,2 @@
+[console_scripts]
+md2notion = md2notion.cli:main

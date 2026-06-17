@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "md2notion"
+version = "0.1.0"
+description = "Convert Markdown to BlockNote-compatible JSON blocks"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = [
+    "markdown-it-py>=3.0",
+    "mdit-py-plugins>=0.4",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+md2notion = "md2notion.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["md2notion*"]
